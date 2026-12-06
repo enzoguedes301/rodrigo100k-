@@ -1,3 +1,11 @@
+# Forca HTTPS (preserva o caminho e a query string, inclusive os UTMs)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L,QSA]
+</IfModule>
+
 # Cache de navegador
 <IfModule mod_expires.c>
   ExpiresActive On
