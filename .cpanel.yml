@@ -3,4 +3,4 @@ deployment:
   tasks:
     - export DEPLOYPATH=/home1/luizta74/public_html
     - /bin/mkdir -p $DEPLOYPATH
-    - /bin/cp -R www.treinocomelasticos.com/. $DEPLOYPATH/
+    - /bin/cp -R queimecomelasticos.online/. $DEPLOYPATH/
